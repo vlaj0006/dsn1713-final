@@ -1,0 +1,110 @@
+:root{
+    --bs-border-radius: 1rem;
+}
+
+body{
+    background-color: #F1ECDD;
+    font-family: "Figtree", sans-serif;
+    font-size: 0.875rem;
+}
+
+h1,
+h2{
+    font-family: "Signika", sans-serif;
+    font-weight: bold;
+}
+
+.bg-dark-green{
+    background-color: #4D4D2C;
+}
+
+.bg-blue{
+    background-color: #B5C8CC;
+}
+
+.bg-green{
+    background-color: #BFBF91;
+}
+
+.bg-yellow{
+    background-color: #EAD377;
+}
+
+.bg-beige{
+    color: #F1ECDD;
+}
+
+.hero{
+    position: relative;
+}
+
+.hero-image{
+    height: 50rem;
+    object-fit: cover;
+    object-position: left;
+}
+
+.hero-text .hero-image{
+    min-height: 18rem;
+}
+
+.hero-title{
+    font-size: 2.5rem;
+}
+
+.hero-subtitle{
+    font-size: 1rem;
+}
+
+@media (min-width: 768px){
+    .hero-title{
+        font-size: 5rem;
+    }
+
+    .hero-subtitle{
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 1200px){
+    .hero-title{
+        font-size: 8rem;
+    }
+
+    .hero-subtitle{
+        font-size: 1.75rem;
+    }
+}
+
+.hero-text .btn{
+    font-family: "Signika", sans-serif;
+    font-weight: bold;
+}
+
+.button-fixed{
+    width: 9rem;
+}
+
+.btn{
+    background-color: #F1ECDD;
+}
+
+.quote-text{
+    max-width: 21rem;
+}
+
+.hero-tint{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(77, 77, 44, 0.4);
+}
+
+.hero-logo{
+    position: absolute;
+    top: 15%;
+    left: 3rem;
+    height: 70%;
+}
